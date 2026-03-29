@@ -1,0 +1,51 @@
+<!-- Preparazione: la pagina HTML di esempio
+
+Per tutti gli esempi di questa lezione, useremo questa pagina:
+-->
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Lezione DOM</title>
+    <style>
+        .evidenziato { background-color: yellow; }
+        .errore { color: red; border: 2px solid red; }
+        .completato { text-decoration: line-through; color: gray; }
+        .nascosto { display: none; }
+        .card { border: 1px solid #ddd; padding: 16px; margin: 8px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h1 id="titolo-principale">La mia pagina</h1>
+
+    <nav>
+        <a href="#" class="link-nav">Home</a>
+        <a href="#" class="link-nav attivo">Chi siamo</a>
+        <a href="#" class="link-nav">Contatti</a>
+    </nav>
+
+    <main id="contenuto">
+        <p class="intro">Benvenuti nella nostra pagina di esempio.</p>
+        <p>Questo è un paragrafo normale.</p>
+
+        <ul id="lista-task">
+            <li class="task">Studiare JavaScript</li>
+            <li class="task completato">Fare la spesa</li>
+            <li class="task">Chiamare il dentista</li>
+        </ul>
+
+        <form id="form-contatto">
+            <input type="text" id="nome" placeholder="Il tuo nome">
+            <input type="email" id="email" placeholder="La tua email">
+            <button type="submit" id="btn-invia">Invia</button>
+        </form>
+    </main>
+
+    <footer>
+        <p data-anno="2025">© 2025 - La mia pagina</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
